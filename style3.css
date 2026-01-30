@@ -1,0 +1,143 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Layout */
+.container {
+  padding: 1rem;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.profile-card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 380px;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+  animation: fadeUp 0.8s ease forwards;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Hover animation */
+.profile-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.2);
+}
+
+/* Header */
+.card-header {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.card-header img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  transition: transform 0.4s ease;
+}
+
+.profile-card:hover img {
+  transform: rotate(4deg) scale(1.05);
+}
+
+/* Body */
+.card-body {
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.card-body h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.25rem;
+}
+
+.role {
+  color: #667eea;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.bio {
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+/* Buttons */
+.actions {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.btn {
+  padding: 0.6rem 1.2rem;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.btn.primary {
+  background: #667eea;
+  color: #fff;
+}
+
+.btn.primary:hover {
+  background: #5563d8;
+}
+
+.btn.outline {
+  border: 2px solid #667eea;
+  color: #667eea;
+}
+
+.btn.outline:hover {
+  background: #667eea;
+  color: #fff;
+}
+
+/* Responsive tweaks */
+@media (min-width: 768px) {
+  .profile-card {
+    max-width: 420px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .profile-card {
+    max-width: 450px;
+  }
+}
+
+/* Animations */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
